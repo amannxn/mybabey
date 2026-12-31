@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Things We Keep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#open">Opening</a><a href="#archive">Us</a><a href="#photos">Photos</a><a href="#videos">Videos</a><a href="#timeline">Timeline</a><a href="#letters">Letters</a><a href="#reasons">Reasons</a><a href="#capsule">Capsule</a><a href="#bitmoji">Together</a><a href="#ladakh">Ladakh</a></nav>
+<main>
+<header id="open"><h1>The Things<br><i>We Keep</i></h1><p id="names" class="hand"></p><p id="intro"></p><a class="btn" href="#archive">Open the archive</a></header>
+<section id="archive"><h2>Our archive</h2><p id="about"></p><p id="counts" class="hand"></p></section>
+<section id="photos"><h2>Photographs</h2>
+<div class="filters"><input id="q" type="search" placeholder="Search memories" aria-label="Search memories"><select id="tag" aria-label="Filter by tag"></select></div>
+<div id="gallery"></div></section>
+<section id="videos"><h2>Moving pictures</h2><div id="reels"></div></section>
+<section id="timeline"><h2>How it went</h2><ol id="line"></ol></section>
+<section id="letters"><h2>Sealed letters</h2><div id="envelopes"></div></section>
+<section id="reasons"><h2>Things I love about you</h2><ul id="loves"></ul><form id="addForm"><input id="newLove" placeholder="Add a reason" aria-label="Add a reason" required><button>Add</button></form></section>
+<section id="capsule"><h2>For later</h2><p id="countdown" class="hand"></p><button id="unseal">Open the capsule</button><p id="capsuleText" aria-live="polite"></p></section>
+<section id="bitmoji"><h2>The two of us</h2><div id="room" class="pair sitting"></div><div class="poses"><button data-pose="apart">Apart</button><button data-pose="sitting">Sit</button><button data-pose="walking">Walk</button><button data-pose="dancing">Dance</button><button data-pose="hug">Hug</button></div></section>
+<section id="ladakh"><canvas id="sky" aria-hidden="true"></canvas><div class="moon"></div>
+<div id="specials"></div>
+<p id="secret" class="hand" aria-live="polite">Touch a bright star.</p>
+<h2 id="final"></h2><p id="finalSub"></p>
+<svg viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#232747" d="M0 90 55 35l40 40 55-65 60 75 45-40 60 55 40-45 45 40v65H0z"/><path fill="#15162c" d="M0 125 70 75l65 50 75-55 80 65 60-35 50 30v30H0z"/><path fill="#09080f" d="M0 145q110-35 210-5t190-10v30H0z"/></svg>
+<div id="stars2" class="pair sitting"></div>
+<button id="stay" aria-pressed="false">Stay a little longer</button></section>
+</main>
+<div id="player"><button id="prev" aria-label="Previous">⏮</button><button id="play" aria-label="Play">▶</button><button id="next" aria-label="Next">⏭</button><div><select id="track" aria-label="Playlist"></select><input id="seek" type="range" value="0" max="100" step="0.1" aria-label="Progress"></div><button id="shuffle" aria-label="Shuffle" aria-pressed="false">⤨</button><button id="mute" aria-label="Mute" aria-pressed="false">🔊</button><input id="vol" type="range" max="1" step="0.05" value="0.7" aria-label="Volume"></div>
+<dialog id="viewer"><button id="close">Close</button><div id="stage"></div><div id="arrows"><button id="back">Previous</button><button id="fwd">Next</button></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
